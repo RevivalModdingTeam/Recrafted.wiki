@@ -9,7 +9,3 @@ The .json file can be named hovewer you like, but it needs to be written properl
 
 Example json file with comments (these **cannot** be in the .json file!)
 
-`
-{
-}
-`
