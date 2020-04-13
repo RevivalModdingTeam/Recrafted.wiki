@@ -1,1 +1,1 @@
-Welcome to the Recrafted wiki!
+# Welcome to the Recrafted wiki!
